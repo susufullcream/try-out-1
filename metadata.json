@@ -1,0 +1,6 @@
+{
+  "name": "Tryout CBT UKMPPD",
+  "description": "Simulasi Computer-Based Test (CBT) UKMPPD dengan bank soal vignette klinis standar nasional, timer ujian, navigasi nomor interaktif, import soal JSON, dan analisis pembahasan lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
